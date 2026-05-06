@@ -1,0 +1,49 @@
+.main {
+  background-color: #cde7ff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  background-image: url("../../assets/svg/rectangleBg.svg");
+  background-repeat: no-repeat;
+  background-position: 100% -180%;
+}
+
+.searchBlcok {
+  padding: 130px 0 300px 0;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.title {
+  font-weight: 700;
+  font-style: Bold;
+  font-size: 64px;
+
+  line-height: 100%;
+  letter-spacing: 0%;
+}
+
+.jobOg {
+  display: flex;
+  
+  width: 100%;
+  padding: 100px;
+}
+
+.jobCat {
+  background: rgba(228, 242, 255, 1);
+  padding: 110px 0px 150px 0px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.jobCatContent {
+  display: flex;
+  flex-direction: column;
+  gap: 135px;
+}
+
+

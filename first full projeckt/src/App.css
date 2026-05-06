@@ -1,0 +1,19 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  text-decoration: none;
+}
+
+.App {
+  font-family: "Raleway", sans-serif;
+  font-size: 16px;
+}
+
+a {
+  color: #000;
+}
+
+.container {
+  width: 1720px;
+}

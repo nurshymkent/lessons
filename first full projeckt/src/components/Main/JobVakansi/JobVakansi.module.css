@@ -1,0 +1,166 @@
+.jobVakansi {
+    display: flex;
+    flex-direction: column;
+   gap: 40px;
+}
+
+.titleBlock {
+    display: flex;
+    flex-direction: column;
+    margin-top: 155px;
+    gap: 11.5px;
+}
+
+.titleBlock h1 {
+font-weight: 700;
+font-style: Bold;
+font-size: 28px;
+line-height: 100%;
+letter-spacing: 0%;
+}
+
+.titleBlock p {
+
+font-weight: 600;
+font-style: "SemiBold";
+font-size: 15px;
+line-height: 100%;
+letter-spacing: 0%;
+color: rgba(141, 141, 141, 0.8);
+}
+
+.jobCards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    column-gap: 187px;
+    row-gap: 40px;
+}
+
+.jobCard {
+     background-color: white;
+     padding: 40px;
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+    justify-content: center;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+
+    box-shadow: 2px 4px 4px 0px rgba(0, 0, 0, 0.15);
+
+}
+
+.jobCard:hover {
+  transform: translateY(-10px); /* немного поднимаем вверх */
+  box-shadow: 4px 8px 20px rgba(0, 0, 0, 0.25); /* увеличиваем тень для глубины */
+  cursor: pointer; /* курсор “рука” */
+}
+
+.jobArea {
+    display: flex;
+    gap: 17px;
+    align-items: center;
+}
+
+.colorDot {
+    width: 14px;
+    height: 14px;
+    border-radius: 50%;
+}
+
+.blue {
+    background: rgba(81, 130, 255, 1);
+}
+
+.pink {
+    background: rgba(255, 81, 238, 1);
+}
+
+.green {
+    background: rgba(88, 217, 77, 1);
+
+}
+
+.orange {
+    background: rgba(255, 144, 81, 1);
+
+}
+
+.red {
+    background: rgba(248, 66, 66, 1);
+
+}
+
+.black {
+    background-color: black;
+}
+
+.cardText {
+font-weight: 500;
+font-style: Medium;
+font-size: 16px;
+line-height: 100%;
+letter-spacing: 0%;
+
+}
+
+
+.jobPosition {
+font-weight: 700;
+font-style: Bold;
+font-size: 22px;
+line-height: 100%;
+letter-spacing: 0%;
+
+}
+
+.jobLocation {
+    display: flex;
+    gap: 14px;
+    align-items: center;
+}
+.jobLocation img {
+    width: 14px;
+    height: 19px;
+}
+
+.logoJob {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+
+.logoJob img {
+    width: 70px;
+    height: 17px;
+}
+
+.buttonWrapper {
+  display: flex;
+  justify-content: center;
+  margin-top: 40px;
+}
+
+.moreButton {
+  width: 246px;
+  height: 63px;
+  background-color: rgba(39, 64, 89, 1);
+  color: #ffffff;
+
+  border: none;
+  
+
+  font-size: 16px;
+  font-weight: 600;
+  
+
+  cursor: pointer;
+  transition: 
+  
+    background-color 0.3s ease, 
+    transform 0.2s ease, 
+    box-shadow 0.3s ease;
+}
+
+.moreButton:hover {
+  background-color: rgba(39, 64, 89, 0.85);
+}

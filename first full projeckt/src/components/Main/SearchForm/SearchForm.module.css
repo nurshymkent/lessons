@@ -1,0 +1,98 @@
+.form {
+  display: flex;
+  max-width: 1135px;
+
+  box-shadow: 6px 5px 9px 0px #00000059;
+}
+
+.inputGroup {
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+
+  flex: 1;
+  background-color: #fff;
+  padding: 30px;
+  gap: 20px;
+}
+
+.imgInp {
+  display: flex;
+  align-items: center;
+  gap: 12px; /* расстояние между иконкой и input */
+  flex: 1; /* растягивает весь контейнер внутри inputGroup */
+  min-width: 0; /* позволяет input реально сжиматься */
+}
+
+.input {
+  flex: 1; /* занимает всё свободное пространство родителя */
+  min-width: 0; /* критично: позволяет реально сжиматься в flex */
+  width: 100%; /* страховка: 100% внутри родителя */
+  border: none;
+  outline: none;
+  line-height: 2;
+  font-size: 18px;
+  font-family: "Raleway", sans-serif;
+  box-sizing: border-box; /* учитывает padding и border */
+}
+
+.input:focus,
+.input:active {
+  border: none;
+  outline: none;
+  box-shadow: none;
+}
+
+.input::placeholder {
+  font-family: "Raleway", sans-serif;
+  font-size: 18px;
+  font-weight: 400;
+  color: #000;
+}
+
+.devider {
+  height: 20px;
+
+  margin: 0 auto;
+
+  border: 1px solid #00000080;
+}
+
+.btnForm {
+  background: #274059;
+  padding: 41px 70px;
+  color: #fff;
+
+  font-weight: 700;
+  font-size: 22px;
+  line-height: 100%;
+  letter-spacing: 0;
+
+  border: none;
+  outline: none;
+  box-shadow: none;
+  cursor: pointer;
+
+  transition: background-color 0.25s ease, transform 0.15s ease,
+    box-shadow 0.25s ease;
+}
+
+/* Hover — мягкий светлый эффект */
+.btnForm:hover {
+  background-color: #3b5066; /* чуть светлее основной */
+  transform: translateY(-0.5px); /* лёгкий подъём */
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.12); /* лёгкая тень */
+}
+
+/* Active — нажатие */
+.btnForm:active {
+  background-color: #1f2f40; /* чуть темнее основной */
+  transform: translateY(0);
+  box-shadow: 0 3px 6px rgba(0, 0, 0, 0.12);
+}
+
+.searchFormIcons {
+  width: 28.3px;
+
+  height: 22.9px;
+}

@@ -1,0 +1,91 @@
+.header {
+  background-color: #cde7ff;
+  padding: 30px 0px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.navigation {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+}
+
+.leftBar {
+  display: flex;
+  justify-content: space-between;
+  gap: 109px;
+  justify-content: center;
+  align-items: center;
+}
+
+.search {
+  display: flex;
+  gap: 53px;
+}
+
+.search a {
+  font-weight: 600;
+  font-style: SemiBold;
+  font-size: 15px;
+
+  line-height: 100%;
+  letter-spacing: 0%;
+}
+
+.logo {
+  width: 111;
+  height: 40;
+  top: 30px;
+  left: 100px;
+  angle: 0 deg;
+  opacity: 1;
+}
+
+.auth {
+  display: flex;
+  gap: 39px;
+  justify-content: center;
+  align-items: center;
+}
+
+.auth a {
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 15px;
+
+  line-height: 100%;
+  letter-spacing: 0%;
+}
+
+.btnHeader {
+  padding: 13px 14px;
+  background-color: #fff;
+  cursor: pointer;
+
+  width: 65px;
+  height: 44px;
+
+  font-weight: 600;
+  font-size: 15px;
+  line-height: 100%;
+
+  border: none;
+
+  transition: background-color 0.25s ease, box-shadow 0.25s ease,
+    transform 0.2s ease;
+}
+
+/* hover */
+.btnHeader:hover {
+  background-color: #f5f5f5;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+  transform: translateY(-2px);
+}
+
+/* active (нажатие) */
+.btnHeader:active {
+  transform: translateY(0);
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.12);
+}

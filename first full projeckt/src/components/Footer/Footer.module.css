@@ -1,0 +1,87 @@
+.footer {
+ display: flex;
+  justify-content: center; /* раздвигаем левый и правый блок */
+  align-items: center;            /* выравнивание по вертикали */
+  padding: 55px 0;
+  background: rgba(82, 96, 109, 1);
+
+
+}
+
+
+
+.footGl {
+  display: flex;
+  
+  flex-direction: column;
+  
+ gap: 55px;
+
+ padding-bottom: 55px;
+  
+}
+
+
+
+.footGl h1 {
+font-weight: 700;
+font-style: Bold;
+font-size: 22px;
+line-height: 100%;
+letter-spacing: 0%;
+color: white;
+}
+
+.nameSyti {
+    display: flex;
+    justify-content: space-between;
+  
+}
+
+.nameSyti a {
+
+font-weight: 600;
+font-style: SemiBold;
+font-size: 22px;
+line-height: 100%;
+letter-spacing: 0%;
+color: rgba(208, 232, 255, 1);
+
+
+}
+
+.nameSyti a:hover {
+    color: #ffffff;        /* меняем цвет */
+    transform: translateY(-3px); /* лёгкое поднятие */
+}
+
+.line {
+  
+  border: none;
+  border-top: 2px solid rgba(70, 84, 97, 1);
+  
+}
+
+.logoFotter {
+    display: flex;
+    justify-content: space-between;
+    padding-top: 55px;
+}
+
+.cooljob {
+    width: 111px;
+    height: 40px;
+}
+
+
+.logoSos {
+
+  display: flex;
+  gap: 37px ;
+}
+
+.logoSos img {
+    width: 26px;
+  height: 22px;
+}
+

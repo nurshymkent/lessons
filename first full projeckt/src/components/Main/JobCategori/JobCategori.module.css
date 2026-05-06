@@ -1,0 +1,101 @@
+.JobCatigori {
+    display: flex;
+    flex-direction: column;
+    gap: 45px;
+
+}
+
+
+.titleCategori {
+font-family: "Raleway";
+font-weight: 700;
+font-style: Bold;
+font-size: 28px;
+line-height: 100%;
+letter-spacing: 0%;
+
+
+}
+
+.allCard {
+     display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    column-gap: 93px;
+    row-gap: 27px;
+    
+}
+
+.card {
+    width: 270px;
+    height: 190px;
+    padding: 30px;
+    background-color: white;
+    box-shadow: 2px 4px 4px 0px rgba(0, 0, 0, 0.15);
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    justify-content: center;
+    cursor: pointer;
+    position: relative;
+    overflow: hidden;
+
+}
+
+.card,
+.arrowCard {
+  transition: transform 0.5s ease, box-shadow 0.5s ease; /* медленнее и плавнее */
+}
+
+.card:hover,
+.arrowCard:hover {
+  transform: translateY(-10px); /* поднимаем на 10px */
+  box-shadow: 4px 8px 20px rgba(0, 0, 0, 0.25); /* усиленная тень */
+}
+
+.cardImg {
+    width: 30px;
+    height: 30px;
+}
+
+.cardText {
+
+font-family: "Raleway";
+font-weight: 500;
+font-style: Medium;
+font-size: 16px;
+line-height: 100%;
+letter-spacing: 0%;
+color: black;
+
+}
+
+.arrowCard {
+    width: 270px;
+    height: 198px;
+    padding: 30px;
+    background-color: #e4f2ff;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    justify-content: center;
+    border: 2px solid #000040;
+    cursor: pointer;
+    
+}
+
+
+
+.arrow {
+    width: 20px;
+    height: 20px;
+}
+
+.arrowText {
+
+font-family: "Raleway";
+font-weight: 500;
+font-style: Medium;
+font-size: 16px;
+line-height: 100%;
+letter-spacing: 0%;
+}
